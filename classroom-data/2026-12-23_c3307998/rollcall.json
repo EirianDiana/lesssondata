@@ -1,0 +1,72 @@
+[
+  {
+    "student": "dcaa91dbc86c",
+    "ts": 1797992603871,
+    "seed": 3398587736,
+    "pool": [
+      "dcaa91dbc86c"
+    ],
+    "algorithm": "Mulberry32",
+    "task": "真心话 · 最想改进的课堂环节是什么？"
+  },
+  {
+    "student": "dcaa91dbc86c",
+    "ts": 1797992607051,
+    "seed": 1166989147,
+    "pool": [
+      "dcaa91dbc86c"
+    ],
+    "algorithm": "Mulberry32",
+    "task": "大冒险 · 用一个生活场景解释系统边界"
+  },
+  {
+    "student": "dcaa91dbc86c",
+    "ts": 1797992608061,
+    "seed": 1346728083,
+    "pool": [
+      "dcaa91dbc86c"
+    ],
+    "algorithm": "Mulberry32",
+    "task": "大冒险 · 用一个生活场景解释系统边界"
+  },
+  {
+    "student": "dcaa91dbc86c",
+    "ts": 1797992609199,
+    "seed": 2015219643,
+    "pool": [
+      "dcaa91dbc86c"
+    ],
+    "algorithm": "Mulberry32",
+    "task": "大冒险 · 用一个生活场景解释系统边界"
+  },
+  {
+    "student": "dcaa91dbc86c",
+    "ts": 1797992610706,
+    "seed": 3240476950,
+    "pool": [
+      "dcaa91dbc86c"
+    ],
+    "algorithm": "Mulberry32",
+    "task": "真心话 · 最容易混淆的概念是什么？"
+  },
+  {
+    "student": "dcaa91dbc86c",
+    "ts": 1797992620682,
+    "seed": 901163096,
+    "pool": [
+      "dcaa91dbc86c"
+    ],
+    "algorithm": "Mulberry32",
+    "task": ""
+  },
+  {
+    "student": "dcaa91dbc86c",
+    "ts": 1797992622904,
+    "seed": 3760509583,
+    "pool": [
+      "dcaa91dbc86c"
+    ],
+    "algorithm": "Mulberry32",
+    "task": ""
+  }
+]
