@@ -1,0 +1,24 @@
+{
+  "schema": "kemai-classroom-archive/1.0",
+  "classroom": {
+    "code": "PY36UH",
+    "title": "信息系统",
+    "status": "open"
+  },
+  "exportedAt": "2026-12-25T09:45:30.637Z",
+  "counts": {
+    "students": 1,
+    "messages": 5,
+    "questions": 0,
+    "responses": 0,
+    "rollcalls": 1
+  },
+  "privacy": {
+    "studentPseudo": "stu_ + sha256(classroomId:studentNo|salt) 前 10 位十六进制",
+    "studentNo": "保留末 2 位，其余替换为 *",
+    "name": "不导出姓名",
+    "messageContent": "6 位以上连续数字替换为 [数字]，截断为 80 字",
+    "openQuestionAnswerKey": "进行中的题目不公开答案，收题后才写入 answer_key 列"
+  },
+  "digest": "4f760730090cb798ae0673322a0589a2db65fba85e0696be4a2c6e9375c8e402"
+}
