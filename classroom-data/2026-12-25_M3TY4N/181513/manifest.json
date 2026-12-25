@@ -1,0 +1,24 @@
+{
+  "schema": "kemai-classroom-archive/1.0",
+  "classroom": {
+    "code": "M3TY4N",
+    "title": "管理学原理",
+    "status": "closed"
+  },
+  "exportedAt": "2026-12-25T10:15:13.737Z",
+  "counts": {
+    "students": 3,
+    "messages": 1,
+    "questions": 0,
+    "responses": 0,
+    "rollcalls": 0
+  },
+  "privacy": {
+    "studentPseudo": "stu_ + sha256(classroomId:studentNo|salt) 前 10 位十六进制",
+    "studentNo": "保留末 2 位，其余替换为 *",
+    "name": "不导出姓名",
+    "messageContent": "6 位以上连续数字替换为 [数字]，截断为 80 字",
+    "openQuestionAnswerKey": "进行中的题目不公开答案，收题后才写入 answer_key 列"
+  },
+  "digest": "afe650d33b06a292d4ab2d183c7eb40838b8591e6fc60628ae477c31c0d6f38f"
+}
